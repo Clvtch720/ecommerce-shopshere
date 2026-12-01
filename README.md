@@ -157,3 +157,4 @@ Developed a full-stack e-commerce platform using React, Django REST Framework an
 
 ![ShopSphere Wishlist](docs/screenshots/wishlist.png)
 
+Co-authored-by: Lckystr720, BoostGoal720
